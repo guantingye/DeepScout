@@ -7,12 +7,13 @@ import { CHAPTERS, GROUPS } from "../pages/chapters.js";
 
 const GROUP_ORDER = ["product", "research", "strategy", "system"];
 
-/* Fill in before publishing. */
+// Social links render only when set to a real URL — leave one null to hide its
+// icon rather than ship a broken placeholder link.
 const AUTHOR = {
-  name: "Your Name",
-  github: "https://github.com/yourhandle",
-  linkedin: "https://linkedin.com/in/yourhandle",
-  email: "mailto:you@example.com",
+  name: "DeepScout",
+  github: "https://github.com/guantingye/DeepScout",
+  linkedin: null,
+  email: null,
 };
 
 export default function SiteFooter() {
@@ -54,9 +55,15 @@ export default function SiteFooter() {
           <div className="site-foot-author">
             <span className="site-foot-author-l">{t.footerBuiltBy}</span>
             <span className="site-foot-author-n">{AUTHOR.name}</span>
-            <a href={AUTHOR.github} className="site-foot-author-ic" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><PiGithubLogo aria-hidden="true" /></a>
-            <a href={AUTHOR.linkedin} className="site-foot-author-ic" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><PiLinkedinLogo aria-hidden="true" /></a>
-            <a href={AUTHOR.email} className="site-foot-author-ic" aria-label="Email"><PiEnvelope aria-hidden="true" /></a>
+            {AUTHOR.github && (
+              <a href={AUTHOR.github} className="site-foot-author-ic" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><PiGithubLogo aria-hidden="true" /></a>
+            )}
+            {AUTHOR.linkedin && (
+              <a href={AUTHOR.linkedin} className="site-foot-author-ic" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><PiLinkedinLogo aria-hidden="true" /></a>
+            )}
+            {AUTHOR.email && (
+              <a href={AUTHOR.email} className="site-foot-author-ic" aria-label="Email"><PiEnvelope aria-hidden="true" /></a>
+            )}
           </div>
           <div className="site-foot-bottom-r">
             <span className="site-foot-built">{t.footerBuiltWith}</span>

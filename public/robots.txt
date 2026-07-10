@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deepscout.example.com/sitemap.xml
+Sitemap: https://guantingye.github.io/DeepScout/sitemap.xml
