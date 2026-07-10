@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Replace https://deepscout.example.com with the deployed domain before submitting to search engines. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://deepscout.example.com/</loc></url>
-  <url><loc>https://deepscout.example.com/copilot</loc></url>
-  <url><loc>https://deepscout.example.com/personas</loc></url>
-  <url><loc>https://deepscout.example.com/journey</loc></url>
-  <url><loc>https://deepscout.example.com/risks</loc></url>
-  <url><loc>https://deepscout.example.com/roadmap</loc></url>
-  <url><loc>https://deepscout.example.com/experiment</loc></url>
-  <url><loc>https://deepscout.example.com/graph</loc></url>
-  <url><loc>https://deepscout.example.com/design-system</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/copilot</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/personas</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/journey</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/risks</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/roadmap</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/experiment</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/graph</loc></url>
+  <url><loc>https://guantingye.github.io/DeepScout/design-system</loc></url>
 </urlset>
