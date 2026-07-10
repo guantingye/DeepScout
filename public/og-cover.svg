@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="8%" r="85%">
+      <stop offset="0%" stop-color="#131a29" />
+      <stop offset="60%" stop-color="#0A0E14" />
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D8C4" stop-opacity="0" />
+      <stop offset="100%" stop-color="#34D8C4" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <g opacity="0.5" stroke="#34D8C4" fill="none">
+    <circle cx="600" cy="300" r="90" opacity="0.18" />
+    <circle cx="600" cy="300" r="150" opacity="0.12" />
+    <circle cx="600" cy="300" r="210" opacity="0.07" />
+  </g>
+  <circle cx="600" cy="300" r="6" fill="#34D8C4" />
+  <circle cx="600" cy="300" r="16" fill="none" stroke="#34D8C4" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <g font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace">
+    <text x="600" y="120" text-anchor="middle" fill="#34D8C4" font-size="15" letter-spacing="6">AI SCOUTING COPILOT</text>
+  </g>
+
+  <text x="600" y="420" text-anchor="middle" fill="#E9EEF6" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="500">DeepScout</text>
+  <text x="600" y="466" text-anchor="middle" fill="#9BA9BC" font-family="ui-sans-serif, -apple-system, 'Segoe UI', sans-serif" font-size="19">
+    深科技 / 新創 Scouting Copilot — an AI product case study
+  </text>
+
+  <g font-family="ui-monospace, 'JetBrains Mono', Menlo, monospace" font-size="12" letter-spacing="2" fill="#66748A">
+    <text x="600" y="520">FUNDING · PATENTS · NEWS · TEAM</text>
+  </g>
+
+  <rect x="0" y="600" width="1200" height="30" fill="url(#fade)" />
+</svg>
