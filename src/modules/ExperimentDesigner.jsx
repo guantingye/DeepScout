@@ -451,7 +451,7 @@ const CSS = `
 @keyframes exFade{from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);}}
 @keyframes exGrow{from{opacity:0;} to{opacity:1;}}
 
-@media (max-width:780px){
+@media (max-width:768px){
   .ex-title{font-size:22px;}
   .ex-vars{grid-template-columns:1fr;}
   .ex-size-out{grid-template-columns:1fr;}

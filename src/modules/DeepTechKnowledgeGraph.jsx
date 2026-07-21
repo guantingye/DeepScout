@@ -598,11 +598,19 @@ const CSS = `
 @keyframes kgFlow{to{stroke-dashoffset:-12;}}
 @keyframes kgFade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
 
+/* content-driven exception: the canvas + 288px side panel need ~860px before
+   they fit side by side; below that the panel stacks under a wider canvas. */
 @media (max-width:860px){
   .kg-body{grid-template-columns:1fr;}
   .kg-title{font-size:21px;}
   .kg-canvas{aspect-ratio:1000/720;}
   .kg-conns{max-height:200px;}
+}
+/* phones: give the force graph more vertical room and larger node labels so
+   55 nodes stay legible on a narrow viewport (sm). */
+@media (max-width:640px){
+  .kg-canvas{aspect-ratio:1000/920;}
+  .kg-label{font-size:13px;}
 }
 
 .kg-root[data-reduced="1"] .kg-dot{animation:none;}

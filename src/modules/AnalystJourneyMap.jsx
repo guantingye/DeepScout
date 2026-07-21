@@ -358,12 +358,12 @@ const CSS = `
 @keyframes jmFadeArea{from{opacity:0;} to{opacity:1;}}
 @keyframes jmFade{from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);}}
 
-@media (max-width:760px){
+@media (max-width:768px){
   .jm-title{font-size:22px;}
   .jm-stages{grid-template-columns:repeat(2,1fr);}
   .jm-cf{grid-template-columns:1fr;}
 }
-@media (max-width:440px){
+@media (max-width:460px){
   .jm-stages{grid-template-columns:1fr;}
   .jm-legend{gap:14px;}
 }

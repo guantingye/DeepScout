@@ -418,7 +418,7 @@ const CSS = `
   .hm-persona-grid{grid-template-columns:1fr 1fr;}
   .hm-chapter-grid{grid-template-columns:repeat(2,1fr);}
 }
-@media (max-width: 720px){
+@media (max-width: 768px){
   .home{padding:0 16px;}
   .hm-hero{padding:72px 16px 48px; margin:0 -16px 8px;}
   .hm-section{padding:56px 0;}

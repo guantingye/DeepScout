@@ -471,7 +471,7 @@ const CSS = `
 @keyframes pjFade{from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);}}
 
 /* responsive */
-@media (max-width:780px){
+@media (max-width:768px){
   .pj-tabs{grid-template-columns:1fr;}
   .pj-body{grid-template-columns:1fr; gap:22px;}
   .pj-title{font-size:23px;}

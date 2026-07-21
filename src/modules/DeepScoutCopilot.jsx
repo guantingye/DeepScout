@@ -731,7 +731,7 @@ const CSS = `
 @keyframes dsFade{from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);}}
 
 /* responsive */
-@media (max-width:720px){
+@media (max-width:768px){
   .ds-feeds{display:none;}
   .ds-snap-head{flex-direction:column; gap:12px;}
   .ds-signal{align-items:flex-start;}

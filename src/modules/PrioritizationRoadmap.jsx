@@ -406,7 +406,7 @@ const CSS = `
 @keyframes prRise{from{opacity:0; transform:translateY(7px);} to{opacity:1; transform:translateY(0);}}
 @keyframes prFade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
 
-@media (max-width:780px){
+@media (max-width:768px){
   .pr-title{font-size:22px;}
   .pr-item{grid-template-columns:30px 1fr; gap:10px 12px;}
   .pr-break{grid-column:1 / -1; flex-wrap:wrap;}

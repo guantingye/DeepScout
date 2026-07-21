@@ -79,7 +79,7 @@ const CSS = `
 .pager-index svg{width:14px; height:14px;}
 .pager-index:hover{color:var(--teal); border-color:rgba(52,216,196,.4); background:var(--teal-soft);}
 
-@media (max-width: 720px){
+@media (max-width: 768px){
   .pager{flex-direction:column; align-items:stretch;}
   .pager-side{max-width:100%;}
   .pager-next{margin-left:0; text-align:left;}

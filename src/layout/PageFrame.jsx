@@ -59,7 +59,7 @@ export default function PageFrame({ chapter }) {
 }
 
 const CSS = `
-.page-frame{max-width:var(--shell-max); margin:0 auto; padding:48px 24px 8px;}
+.page-frame{max-width:var(--shell-max); margin:0 auto; padding:var(--flow) var(--gutter) 8px;}
 .pf-head{max-width:760px; margin:0 auto 40px;}
 .pf-eyebrow{display:flex; align-items:center; gap:10px; margin-bottom:16px;}
 .pf-num{font-family:var(--mono); font-size:12px; letter-spacing:.1em; color:var(--teal);}
@@ -80,10 +80,6 @@ const CSS = `
 .pf-note-brief{font-size:13.5px; line-height:1.65; color:var(--ink-2); margin:0;}
 
 .pf-stage{display:flex; justify-content:center;}
-
-@media (max-width: 720px){
-  .page-frame{padding:36px 16px 8px;}
-}
 `;
 
 const LOADING_CSS = `

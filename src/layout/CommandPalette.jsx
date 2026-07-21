@@ -194,11 +194,11 @@ const CSS = `
 
 .cmdk-scrim{
   position:fixed; inset:0; z-index:80; background:rgba(6,9,13,.72);
-  display:flex; align-items:flex-start; justify-content:center; padding:12vh 20px 20px;
+  display:flex; align-items:flex-start; justify-content:center; padding:12dvh 20px 20px;
   animation:cmdkFade .16s ease both;
 }
 .cmdk-panel{
-  width:100%; max-width:560px; max-height:70vh; display:flex; flex-direction:column;
+  width:100%; max-width:560px; max-height:70dvh; display:flex; flex-direction:column;
   background:var(--panel); border:1px solid var(--line-2); border-radius:var(--r-lg);
   box-shadow:0 30px 80px -20px rgba(0,0,0,.7); overflow:hidden;
   animation:cmdkSlide .18s cubic-bezier(.16,1,.3,1) both;
@@ -243,7 +243,7 @@ const CSS = `
   .cmdk-scrim, .cmdk-panel{animation:none;}
 }
 @media (max-width:640px){
-  .cmdk-scrim{padding:8vh 12px 12px;}
+  .cmdk-scrim{padding:8dvh 12px 12px;}
   .cmdk-item-sector{display:none;}
 }
 `;

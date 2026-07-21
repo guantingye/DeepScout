@@ -40,6 +40,25 @@
   --dur-3: 400ms;
 
   --shell-max: 1180px;
+
+  /* -------------------------------------------------------------------------
+     Responsive system — one documented breakpoint scale for the whole app.
+     Media queries elsewhere must snap to these; do not invent new values.
+
+       xs   ≤ 460px   small phone fine-tuning
+       sm   ≤ 640px   phone
+       md   ≤ 768px   tablet portrait / large phone  · PRIMARY stack point
+       lg   ≤ 900px   tablet landscape · dense two-pane layouts stack here
+       xl   ≥ 980px   desktop · full nav
+       max  = 1180px  content cap (--shell-max)
+
+     Content-driven exceptions are allowed only where a component's own
+     contents demand it (e.g. the knowledge-graph canvas needs 860px before
+     its side panel fits); those are labelled at the query.
+  ------------------------------------------------------------------------- */
+  --gutter: clamp(16px, 4.2vw, 24px);   /* shell horizontal gutter, fluid */
+  --gutter-lg: clamp(16px, 5vw, 32px);
+  --flow: clamp(32px, 6vw, 48px);       /* shell vertical rhythm, fluid */
 }
 
 *,

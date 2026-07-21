@@ -667,8 +667,14 @@ const CSS = `
 @keyframes rgFade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
 
 /* responsive */
-@media (max-width:760px){
+/* dense two-pane matrix stacks at lg: below ~900px the side-by-side plot gets
+   too narrow and node tooltips crowd, so tablet portrait gets a full-width plot. */
+@media (max-width:900px){
   .rg-grid{grid-template-columns:1fr; gap:26px;}
+  .rg-plot{min-height:0;}
+  .rg-matrix-wrap{grid-template-columns:20px 1fr;}
+}
+@media (max-width:768px){
   .rg-controls{gap:16px;}
   .rg-stats{gap:20px;}
   .rg-title{font-size:23px;}
@@ -676,10 +682,8 @@ const CSS = `
   .rg-reg-cat{order:1;} .rg-reg-g{order:2; text-align:right;}
   .rg-reg-name{order:3; grid-column:1 / -1;}
   .rg-reg-shift{order:4; grid-column:1 / -1;}
-  .rg-plot{min-height:0;}
-  .rg-matrix-wrap{grid-template-columns:20px 1fr;}
 }
-@media (max-width:440px){
+@media (max-width:460px){
   .rg-stat-n{font-size:24px;}
   .rg-reg-tier em{min-width:0;}
 }

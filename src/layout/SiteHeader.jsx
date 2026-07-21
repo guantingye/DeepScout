@@ -157,7 +157,7 @@ const CSS = `
 .site-head-row{
   max-width:var(--shell-max); margin:0 auto;
   display:flex; align-items:center; gap:20px;
-  padding:14px 24px;
+  padding:14px var(--gutter);
 }
 .site-brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit; flex-shrink:0;}
 .site-dot{width:8px; height:8px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 4px var(--teal-soft); animation:siteDotPulse 2.4s ease-in-out infinite;}
@@ -197,6 +197,8 @@ const CSS = `
 
 @media (pointer: coarse){
   .site-burger{width:44px; height:44px;}
+  .site-drawer-close{width:44px; height:44px;}
+  .site-nav-link{padding:9px 10px;}
 }
 
 .site-nav{display:none;}

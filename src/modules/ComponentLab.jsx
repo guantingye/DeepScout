@@ -564,7 +564,7 @@ const CSS = `
 @keyframes clSlide{to{left:calc(100% - 18px);}}
 @keyframes clBlink{50%{opacity:0;}}
 
-@media (max-width:780px){
+@media (max-width:768px){
   .cl-title{font-size:22px;}
   .cl-colors,.cl-surfaces{grid-template-columns:1fr;}
   .cl-block-split{grid-template-columns:1fr; gap:22px;}
