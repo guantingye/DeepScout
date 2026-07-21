@@ -26,7 +26,7 @@ export const CHAPTERS = [
     },
     brief: {
       en: "This is the shipped core loop: scan signals, resolve a structured brief, flag what's unverified, hand the decision to a human. Every other chapter in this case study explains a decision that shows up here.",
-      zh: "這是產品已經上線的核心迴圈：掃描訊號、解析成結構化 brief、標出未驗證的部分、把決策權交還給人。這份案例其他章節談的，都是最後會落在這裡的設計決策。",
+      zh: "這是案例原型中的核心迴圈：掃描訊號、整理成結構化 brief、標出未驗證的內容，再把判斷交給分析師。其他章節說明的設計決策，都能在這個互動原型中找到對應。",
     },
     load: () => import("../modules/DeepScoutCopilot.jsx"),
   },
@@ -43,7 +43,7 @@ export const CHAPTERS = [
     },
     brief: {
       en: "Research personas only matter if they change what ships. Switching persona re-emphasises the same compact brief, then traces each job-to-be-done back to a design decision live in the Copilot.",
-      zh: "人物誌研究如果沒有改變產品，就只是裝飾。切換 persona，同一份精簡 brief 會重新強調不同重點；每個待辦任務背後，都對得上 Copilot 裡真正上線的設計決策。",
+      zh: "人物誌的價值，在於讓不同需求反映到設計中。切換角色後，同一份 brief 會突出不同資訊；各項待辦任務，也能對應到 Copilot 原型中的介面決策。",
     },
     load: () => import("../modules/PersonaJobsSwitcher.jsx"),
   },
@@ -60,7 +60,7 @@ export const CHAPTERS = [
     },
     brief: {
       en: "Two overlaid curves compare the analyst's confidence across a scouting task, with and without DeepScout. The lift at Assess is deliberately modest: judgment stays human.",
-      zh: "兩條疊在一起的曲線，比較分析師在偵搜任務中有沒有用 DeepScout 的信心變化。「評估」階段的提升被刻意壓低：判斷這件事，還是留給人來做。",
+      zh: "兩條曲線比較現行流程與導入 DeepScout 後的預期信心變化。「評估」階段只設定有限改善，因為最後的判斷仍由分析師負責。",
     },
     load: () => import("../modules/AnalystJourneyMap.jsx"),
   },
@@ -107,7 +107,7 @@ export const CHAPTERS = [
     title: { en: "Experiment Design", zh: "實驗設計" },
     lede: {
       en: "Proving the AI helped — and watching the ways it could quietly hurt.",
-      zh: "證明 AI 真的有幫助，同時盯緊它可能悄悄造成傷害的地方。",
+      zh: "檢驗 AI 是否真的有幫助，也確認它是否帶來新的風險。",
     },
     brief: {
       en: "An MDE slider live-computes sample size and duration; running the test plots a 95% CI effect alongside guardrail metrics that catch quiet over-trust or fabrication-acceptance.",

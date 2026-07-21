@@ -38,7 +38,7 @@ const PERSONAS = [
     gains: [
       { en: "Every field carries its source.", zh: "每個欄位都附來源。" },
       { en: "Gaps are visible, not hidden.", zh: "缺口是可見的，不被隱藏。" },
-      { en: "Hours back on every brief.", zh: "每份 brief 省下數小時。" },
+      { en: "Hours back on every brief.", zh: "減少每份 brief 的資料整理時間。" },
     ],
     quote: { en: "I don't need it to be sure. I need it to tell me what it's sure about.", zh: "我不需要它有把握。我需要它告訴我它對哪些事有把握。" },
     zones: { snapshot: "secondary", signal: "dim", evidence: "primary", open: "primary", reco: "dim", coverage: "dim" },
@@ -155,10 +155,10 @@ const COPY = {
     lgP: "主要讀取", lgS: "次要", lgD: "淡化",
     reads: "讀取重點",
     decisions: "服務這個角色的設計決策",
-    shipped: "已實作",
+    shipped: "原型已呈現",
     metric: "成功訊號",
     z: { snapshot: "快照", signal: "訊號", evidence: "證據", open: "缺口", reco: "下一步", coverage: "覆蓋" },
-    foot: "● 代表已在 DeepScout Copilot 實作的決策。",
+    foot: "● 代表這項設計已呈現在 DeepScout Copilot 互動原型中。",
   },
 };
 

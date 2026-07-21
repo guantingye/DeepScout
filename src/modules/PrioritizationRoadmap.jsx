@@ -42,10 +42,10 @@ const STAGES_B = [
 ];
 
 const GATES = [
-  { id: "g1", stage: "concept", name: { en: "Problem validated", zh: "問題已驗證" },
-    criteria: [{ en: "Analyst pain confirmed across discovery interviews", zh: "透過探索訪談確認分析師痛點" }, { en: "Opportunity brief signed off by the innovation lead", zh: "機會 brief 經創新主管簽核" }],
+  { id: "g1", stage: "concept", name: { en: "Problem validated", zh: "問題驗證" },
+    criteria: [{ en: "Analyst pain confirmed across discovery interviews", zh: "以探索訪談確認分析師面對的問題" }, { en: "Opportunity brief signed off by the innovation lead", zh: "由創新主管確認機會 brief" }],
     rule: { en: "Go to concept build · else reframe the problem", zh: "進入概念開發 · 否則重構問題" },
-    evidence: { en: "Discovery research · persona job stories", zh: "探索研究 · persona job story" } },
+    evidence: { en: "Discovery research · persona job stories", zh: "探索研究 · Persona 工作情境" } },
   { id: "g2", stage: "concept", name: { en: "Model feasibility", zh: "模型可行性" },
     criteria: [{ en: "Structured brief hits the quality bar on a gold test set", zh: "結構化 brief 在黃金測試集達品質門檻" }, { en: "Core guardrails prototyped: source-required, refusal", zh: "核心防護欄已原型：來源必填、拒答" }],
     rule: { en: "Go to pilot · else iterate model & prompts", zh: "進入試點 · 否則迭代模型與提示" },
@@ -90,14 +90,14 @@ const COPY = {
   },
   zh: {
     module: "優先級與決策關卡",
-    title: "該做什麼，以及它得過哪些關才能出。",
-    lede: "每次上線背後有兩個決策：哪個機會值得下一個 sprint，以及在進到下一階段前什麼必須成立。切換評分鏡片，看優先級如何改變；打開任一關卡，看它的 entry criteria 與 go / hold / kill 規則。",
+    title: "決定先做什麼，以及何時能進入下一階段。",
+    lede: "每次推進都要回答兩個問題：哪個機會值得投入下一個 sprint，以及進入下一階段前必須具備哪些條件。切換評分方式可以比較排序差異；展開關卡則能查看進入條件與繼續、暫緩或終止的判斷規則。",
     secA: "BACKLOG · 已評分",
     rice: "RICE", ie: "影響 / 投入",
     riceF: "（觸及 × 影響 × 信心）÷ 投入", ieF: "影響 ÷ 投入",
     reach: "觸及", impact: "影響", conf: "信心", effort: "投入",
     score: "分數", other: { rice: "RICE", ie: "影/投" }, robust: "穩健之選", shipped: "Copilot 已上線",
-    quad: { quick: "速贏", big: "大注", money: "錢坑", fill: "填空", consider: "斟酌" },
+    quad: { quick: "優先處理", big: "策略投入", money: "投入過高", fill: "彈性補位", consider: "進一步評估" },
     secB: "推出 · 7 道決策關卡",
     scrollHint: "← 左右滑動看完整 7 道關卡 →",
     gate: "關卡", criteriaL: "進入條件", ruleL: "決策", evidenceL: "依據",

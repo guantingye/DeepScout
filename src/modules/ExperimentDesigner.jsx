@@ -65,7 +65,7 @@ const COPY = {
   },
   zh: {
     module: "實驗設計",
-    title: "證明 AI 有幫上忙——同時守住它可能悄悄造成的傷害。",
+    title: "檢驗 AI 是否有效，也留意它可能帶來的風險。",
     lede: "速度容易慶祝、也容易造假。這個實驗要檢驗 DeepScout 的 AI 起草 brief 是不是真的幫到了分析師，同時用 guardrail 指標盯住生成式功能可能藏起來的失效：決策品質下降，還有悄悄發生的 over-trust。",
     hypL: "假說", ifL: "若", thenL: "則", becL: "因為", withoutL: "且不",
     hypIf: "給分析師一份 AI 起草、附來源、標記旗標的 brief",
@@ -86,11 +86,11 @@ const COPY = {
     mdeL: "最小可偵測效果",
     perArm: "每組", total: "總計", dur: "預估時程", wk: "週",
     runL: "執行實驗（模擬）", replayL: "重播",
-    resL: "結果 · 主要指標", ctrl: "對照組", treat: "實驗組", minU: "分",
+    resL: "模擬結果 · 主要指標", ctrl: "對照組", treat: "實驗組", minU: "分",
     effectL: "效果", ci95: "95% 信賴區間",
     guardResL: "防護欄檢查", within: "在容許範圍內", watch: "留意", breach: "越界", marginW: "容許",
-    verdictL: "決策", verdict: "上線 · 但持續監測",
-    verdictBody: "主要指標顯著改善、品質維持。over-trust 略升但仍在容許範圍內——上線，並持續盯住自動化偏誤這道防護欄。",
+    verdictL: "示意決策", verdict: "可進入下一階段 · 持續監測",
+    verdictBody: "在這組模擬數據中，主要指標改善，品質指標維持；過度信任率略升，但仍在設定的容許範圍內。依這套判斷規則，可進入下一階段並持續監測自動化偏誤。",
     foot: "效果與 guardrail 數字為示意。上線的規則很單純：主要指標要贏，而且每道防護欄都得守住，兩個條件缺一不可。",
   },
 };

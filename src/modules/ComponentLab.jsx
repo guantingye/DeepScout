@@ -69,8 +69,8 @@ const COPY = {
   },
   zh: {
     module: "元件實驗室 · NEURAL SIGNAL OS",
-    title: "這份 case study 所依據的設計系統。",
-    lede: "這個專案的每一件 artifact 都取自同一組 token 與同一套元件庫。這裡就是那份參考：附實測對比的色彩、每一個元件狀態，以及整套系統遵循的無障礙規則。",
+    title: "這份案例共用的設計系統。",
+    lede: "各章節共用同一組設計 token 與元件庫。這裡集中呈現色彩對比、元件狀態與無障礙規則，作為介面設計與前端實作的共同基準。",
     views: { tokens: "Token", components: "元件", responsive: "響應式" },
     colorL: "色彩 · 對比（相對 bg）", surfL: "表面", typeL: "字級", spaceL: "間距", radL: "圓角", motionL: "動態",
     ratio: "相對 bg", aaa: "AAA", aa: "AA", aaLarge: "AA 大字", fail: "偏低",

@@ -35,7 +35,7 @@ export const COMPANIES = {
     },
     summary: {
       en: "Frore's AirJet chip replaces fans with a solid-state jet of air, and its LiquidJet variant pushes the same physics into rack-scale liquid cooling. Four funding rounds in six years and a March 2026 Series D on top of a fresh $80M Series C say the market believes it. The thing to check directly: real deployed volume versus design wins still on paper.",
-      zh: "Frore 的 AirJet 晶片用固態噴流取代風扇，LiquidJet 則把同一套物理原理搬進機櫃級液冷。六年內四輪募資，2024 年才拿完 8000 萬美元 C 輪，2026 年 3 月又進了 D 輪，市場顯然買單。值得直接問清楚的是：真正量產出貨的數字，還是仍停留在紙上的 design win。",
+      zh: "Frore 的 AirJet 晶片用固態噴流取代風扇，LiquidJet 則把同一套物理原理搬進機櫃級液冷。六年內完成四輪募資，2024 年取得 8000 萬美元 C 輪，2026 年 3 月再完成 D 輪，顯示投資人持續投入。值得直接問清楚的是：真正量產出貨的數字，還是仍停留在紙上的 design win。",
     },
     fields: [
       { key: "funding", label: { en: "Funding", zh: "融資" }, value: { en: "$340M total · Series D closed Mar 2026", zh: "累計 3.4 億美元 · 2026 年 3 月完成 D 輪" }, confidence: "high", source: { label: { en: "Company release + Tracxn", zh: "官方新聞稿 + Tracxn" }, url: "https://www.froresystems.com/media-room/frore-systems-the-maker-of-airjet-thermal-solutions-accelerates-unleashing-the-performance-of-ai-platforms-with-80m-series-c-fundraising", retrievedAt: RETRIEVED } },
@@ -100,7 +100,7 @@ export const COMPANIES = {
       { key: "moat", label: { en: "Technology / moat", zh: "技術 / 護城河" }, value: { en: "Microconvective direct-to-chip liquid cooling, MIT origin", zh: "源自 MIT 的微對流直觸式晶片液冷技術" }, confidence: "high", source: { label: { en: "HPCwire acquisition coverage", zh: "HPCwire 收購報導" }, url: "https://www.hpcwire.com/off-the-wire/flex-acquires-jetcool-to-expand-data-center-and-power-portfolio/", retrievedAt: RETRIEVED } },
     ],
     open: [{ field: { en: "Post-acquisition roadmap", zh: "併購後的產品路徑" }, note: { en: "Whether JetCool's tech ships standalone or folds into Flex's line is not yet public.", zh: "JetCool 技術未來是獨立出貨還是併入 Flex 產品線，目前尚未公開。" }, level: "unverified" }],
-    reco: { verdict: "pass", rationale: { en: "Thesis resolved by acquisition, not by failure. Pass as a scouting target — but log the outcome, it validates the sector.", zh: "命題是被收購解決的，不是失敗收場。作為偵搜標的可以放掉——但這個結果值得記錄，它證明了這個賽道是對的。" } },
+    reco: { verdict: "pass", rationale: { en: "Thesis resolved by acquisition, not by failure. Pass as a scouting target — but log the outcome, it validates the sector.", zh: "公司已被收購，不再是獨立的偵搜標的。這筆交易仍值得記錄，可作為觀察該領域發展的一項訊號。" } },
     relations: { investors: [], techs: ["t_liquidcool"], origin: "mit", acquiredBy: "flex" },
   },
 
@@ -109,7 +109,7 @@ export const COMPANIES = {
     signal: "strong",
     tagline: {
       en: "Optical I/O chiplets that move data between AI chips at the speed of light.",
-      zh: "光學 I/O 小晶片，讓 AI 晶片之間的資料傳輸用光速進行。",
+      zh: "以光學 I/O 小晶片處理 AI 晶片間的高速資料傳輸。",
     },
     snapshot: {
       stage: "Series D",
@@ -376,7 +376,7 @@ export const COMPANIES = {
     },
     summary: {
       en: "Black Semiconductor is an RWTH Aachen spinout, founded by brothers Daniel and Sebastian Schall, integrating graphene photonics directly onto standard chips. Its funding is unusual: €254.4M of it is public IPCEI grant money from the German government, alongside €25.7M in private equity from Porsche Ventures and others. It has already broken ground on a 15,000m² fab. Real government conviction, but a funding mix that is worth understanding before comparing it to a pure venture-backed peer.",
-      zh: "Black Semiconductor 是 RWTH 亞琛工業大學的衍生新創，由 Schall 兄弟（Daniel 與 Sebastian）創辦，把石墨烯光子技術直接整合進標準晶片。它的資金結構比較特別：其中 2.544 億歐元是德國政府的 IPCEI 公共補助，另外還有來自 Porsche Ventures 等投資人的 2570 萬歐元私募股權。目前已經動工興建一座 1.5 萬平方公尺的晶圓廠。這是德國政府真金白銀的信心，但資金組成跟純創投支持的同業不一樣，比較之前值得先搞清楚這一點。",
+      zh: "Black Semiconductor 是 RWTH 亞琛工業大學的衍生新創，由 Schall 兄弟（Daniel 與 Sebastian）創辦，把石墨烯光子技術直接整合進標準晶片。它的資金結構比較特別：其中 2.544 億歐元是德國政府的 IPCEI 公共補助，另外還有來自 Porsche Ventures 等投資人的 2570 萬歐元私募股權。目前已經動工興建一座 1.5 萬平方公尺的晶圓廠。大額公共補助反映德國政府對這項產業計畫的投入，但資金結構與主要由創投支持的同業不同，比較時需要分開判讀。",
     },
     fields: [
       { key: "funding", label: { en: "Funding", zh: "融資" }, value: { en: "€254.4M public IPCEI grant + €25.7M private equity", zh: "2.544 億歐元 IPCEI 公共補助 + 2570 萬歐元私募股權" }, confidence: "high", source: { label: { en: "TechCrunch + company release", zh: "TechCrunch + 官方新聞稿" }, url: "https://techcrunch.com/2024/06/12/germanys-black-semiconductor-raises-273m-for-graphene-based-chip-tech/", retrievedAt: RETRIEVED } },

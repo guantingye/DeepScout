@@ -14,7 +14,7 @@ function groupChapters(groupId) {
 }
 
 export default function SiteHeader() {
-  const { lang, setLang } = useLanguage();
+  const { lang } = useLanguage();
   const t = SHELL[lang];
   const location = useLocation();
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -93,22 +93,6 @@ export default function SiteHeader() {
             {t.viewDemo}
             <PiArrowUpRight aria-hidden="true" />
           </NavLink>
-          <div className="site-lang" role="group" aria-label={t.langLabel}>
-            <button
-              className={"site-lang-b" + (lang === "en" ? " is-active" : "")}
-              onClick={() => setLang("en")}
-              aria-pressed={lang === "en"}
-            >
-              EN
-            </button>
-            <button
-              className={"site-lang-b" + (lang === "zh" ? " is-active" : "")}
-              onClick={() => setLang("zh")}
-              aria-pressed={lang === "zh"}
-            >
-              繁中
-            </button>
-          </div>
           <button
             ref={openerRef}
             className="site-burger"
@@ -205,9 +189,6 @@ const CSS = `
 }
 .site-demo-cta:hover{filter:brightness(1.08);}
 .site-demo-cta svg{width:12px; height:12px;}
-.site-lang{display:flex; border:1px solid var(--line-2); border-radius:20px; overflow:hidden; flex-shrink:0;}
-.site-lang-b{padding:6px 11px; font-size:11px; letter-spacing:.06em; color:var(--ink-2); font-family:var(--mono); background:none; border:none; cursor:pointer;}
-.site-lang-b.is-active{background:var(--teal-soft); color:var(--teal);}
 .site-burger{
   display:flex; align-items:center; justify-content:center; width:36px; height:36px;
   border:1px solid var(--line-2); border-radius:10px; background:none; color:var(--ink); cursor:pointer;
@@ -215,7 +196,6 @@ const CSS = `
 .site-burger svg{width:18px; height:18px;}
 
 @media (pointer: coarse){
-  .site-lang-b{padding:14px 13px;}
   .site-burger{width:44px; height:44px;}
 }
 
